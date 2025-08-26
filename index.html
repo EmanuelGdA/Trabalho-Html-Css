@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<!--
+  Define que o documento segue o padrão HTML5.
+  Ajuda o navegador a renderizar a página no modo mais compatível.
+-->
+<html lang="pt-BR">
+  <!--
+  A tag raiz do documento. O atributo lang="pt-BR" indica ao navegador,
+  leitores de tela e motores de busca que o conteúdo está em português do Brasil.
+-->
+<head>
+  <!--
+    <head> contém metadados/configurações da página (não visíveis),
+    como codificação, título, SEO, etc.
+  -->
+  <meta charset="UTF-8">
+  <!--
+    Define a codificação de caracteres (UTF-8), permitindo acentos,
+    emojis e caracteres especiais sem quebrar.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--
+    Faz a página se ajustar ao tamanho da tela (responsividade), principalmente em mobile.
+    width=device-width: usa a largura real do dispositivo.
+    initial-scale=1.0: nível de zoom inicial.
+  -->
+
+  <title>Freddie Mercury — Biografia</title>
+  <!--
+    Título que aparece na aba do navegador e é usado por buscadores.
+  -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--
+    Conteúdo visível da página. Tudo que o usuário vê fica dentro de <body>.
+  -->
+ <div id="informacoes"></div>
+  <!--é um contêiner (um "bloco") usado para agrupar elementos na página.
+  Ele não muda nada visualmente por si só, mas serve para organizar o layout e separar
+  partes do conteúdo.
+  -->
+  <h1>Freddie Mercury</h1>
+  <!--
+    Cabeçalho de nível 1 (o mais importante da página). Deve existir apenas um H1 por página
+    em geral, pois indica o tema principal para SEO e acessibilidade.
+  -->
+
+  <h2>A voz lendária por trás do Queen</h2>
+  <!--
+    Cabeçalho de nível 2: subtítulo/section abaixo do H1.
+  -->
+  <p>
+    Freddie Mercury (1946–1991) foi cantor, compositor e o carismático vocalista da banda Queen.
+</p> 
+<!--
+    <p> cria um parágrafo de texto. Use para blocos de texto corrido.
+  -->
+
+   <p>
+      Com alcance vocal extraordinário e presença de palco marcante, tornou-se um dos artistas 
+    mais influentes da música popular.
+  </p>
+
+  <img src="https://www.midiorama.com/wp-content/uploads/2016/09/freddie-mercury-1.jpg" alt="Freddie Mercury cantando ao vivo" width="300">
+  <!--
+    <img> exibe uma imagem.
+      - src: URL/arquivo da imagem.
+      - alt: descrição textual da imagem; essencial para acessibilidade (leitores de tela) e SEO.
+      - width: define a largura renderizada (em px). Altura é ajustada proporcionalmente.
+    OBS: Em projetos reais, prefira controlar tamanho via CSS (max-width, etc.) para responsividade.
+  -->
+  <p><h6>Freddie Mercury em performance (anos 1980).</h6></p>
+<!--
+    <small> indica uma observação/nota com ênfase reduzida (geralmente fonte menor),
+    ideal para legendas de imagem e disclaimers.
+  -->
+  <h3>Principais Momentos da Vida</h3>
+  <!--
+    <h3> é um título de terceiro nível, normalmente usado para seções dentro de um tópico.
+  -->
+  <ol>
+    <!--
+      <ol> cria uma lista ordenada (numerada). Útil para cronologias e passos.
+    -->
+    <div id="listaordenada">
+
+    <li><strong>1946</strong> — Nasce em Zanzibar (Farrokh Bulsara).</li>
+    <!--
+      <li> é um item da lista. <strong> dá ênfase forte (semântica) — importante para leitores de tela.
+    -->
+    <li><strong>1954–1963</strong> — Infância/estudos na Índia; aprende piano.</li>
+    <li><strong>1964</strong> — Muda-se com a família para o Reino Unido.</li>
+    <li><strong>1970</strong> — Forma o <em>Queen</em> com Brian May e Roger Taylor; John Deacon entra em 1971.</li>
+    <!--
+      <em> indica ênfase “em destaque” (ênfase semântica, normalmente itálico).
+    -->
+    <li><strong>1975</strong> — Lança “Bohemian Rhapsody”.</li>
+    <li><strong>1985</strong> — Show histórico no <em>Live Aid</em> (Wembley).</li>
+    <li><strong>1987</strong> — Lança o projeto <em>Barcelona</em> com Montserrat Caballé.</li>
+    <li><strong>1991</strong> — Falece em Londres.</li>
+    </div>
+  </ol>
+
+</div>
+  <h3>Contribuições Artísticas</h3>
+  <ul>
+    <!--
+      <ul> cria uma lista não ordenada (com marcadores). Use para pontos soltos/atributos.
+    -->
+    <li>Vocalista e frontman do Queen.</li>
+    <li>Compositor de “Bohemian Rhapsody”, “Somebody to Love”, “We Are the Champions”, “Don’t Stop Me Now”, entre outras.</li>
+    <li>Inovação em estúdio e nos videoclipes; mistura de rock, ópera e pop.</li>
+    <li>Performances ao vivo consagradas, especialmente no Live Aid (1985).</li>
+  </ul>
+
+  </div>
+  
+  <h3>Curiosidades</h3>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <!--
+      <table> cria uma tabela de dados.
+        - border="1": desenha borda simples.
+        - cellpadding="6": espaçamento interno nas células.
+        - cellspacing="0": remove espaço entre células.
+    -->
+    <tr>
+      <!-- <tr> = table row (linha da tabela). -->
+      <th>Fato</th>
+      <th>Descrição</th>
+      <!--
+        <th> define cabeçalho de coluna.
+      -->
+    </tr>
+    <tr>
+      <td>Origem</td>
+      <td>Nascido em Zanzibar; infância na Índia; vida adulta no Reino Unido.</td>
+      <!-- <td> = table data (célula de dados). -->
+    </tr>
+    <tr>
+      <td>Instrumentos</td>
+      <td>Voz e piano.</td>
+    </tr>
+    <tr>
+      <td>Alcance vocal</td>
+      <td>Conhecido pelo poder e versatilidade, do grave ao falsete.</td>
+    </tr>
+    <tr>
+      <td>Parceria</td>
+      <td>Álbum <em>Barcelona</em> com a soprano Montserrat Caballé (1987).</td>
+    </tr>
+    <tr>
+      <td>Legado</td>
+      <td>Ícone da música; canções seguem entre as mais executadas do rock.</td>
+    </tr>
+  </table>
+
+  <h3>Saiba mais</h3>
+  <p>
+    <a href="https://pt.wikipedia.org/wiki/Freddie_Mercury" target="_blank">Wikipedia - Freddie Mercury</a><br>
+    <a href="https://www.queenonline.com/" target="_blank">Queen - Site Oficial</a>
+    <!--
+    <a> cria um link.
+      - href: destino do link.
+      - target="_blank": abre em nova aba/janela.
+      - rel="noopener noreferrer": segurança/performance ao abrir nova aba (evita acesso ao window.opener).
+    <br> quebra de linha. Para espaçamentos maiores entre linhas/blocos.
+  -->
+  </p>
+
+  <h3>Formulário de Opinião</h3>
+  <form action="#" method="post">
+     <!--
+      <form> cria um formulário de envio de dados.
+        - action: URL para onde os dados serão enviados. Aqui "#"
+          significa “não envia para servidor” (exemplo/demonstrativo).
+        - method="post": método HTTP para envio (POST envia no corpo da requisição).
+      Em um site real, substitua action por uma rota/endpoint válido.
+    -->
+    <label for="nome">Nome:</label><br>
+    <!--
+      <label> rotula um campo e associa texto ao input via for="id".
+      Isso melhora acessibilidade (clicar no rótulo foca o campo).
+    -->
+    <input type="text" id="nome" name="nome"><br><br>
+    <!--
+      <input type="text"> cria um campo de texto de uma linha.
+        - id deve bater com o for do <label>.
+        - name é a chave usada no envio dos dados do formulário.
+    -->
+
+    <label for="email">E-mail:</label><br>
+    <input type="email" id="email" name="email"><br><br>
+    <!--
+      type="email" ativa validação básica de e-mail no navegador e teclados específicos no mobile.
+    -->
+
+    <label for="contrib">Qual foi a maior contribuição?</label><br>
+    <select id="contrib" name="contrib">
+      <!--
+        <select> cria um menu suspenso. Cada <option> é uma escolha.
+        id/name seguem a mesma lógica do input: ligação com label e chave de envio.
+      -->
+      <option>Bohemian Rhapsody</option>
+      <option>Live Aid (1985)</option>
+      <option>We Are the Champions</option>
+      <option>Outro</option>
+    </select><br><br>
+
+    <label for="mensagem">Comentário:</label><br>
+    <textarea id="mensagem" name="mensagem" rows="4" cols="40"></textarea><br><br>
+    <!--
+      <textarea> cria um campo de múltiplas linhas.
+        - rows/cols sugerem o tamanho inicial. Em projetos modernos, é comum ajustar via CSS.
+    -->
+
+    <button type="submit">Enviar Opinião</button>
+    <!--
+      <button type="submit"> envia o formulário.
+      O navegador faz a submissão para a URL em action com o método definido (post).
+    -->
+  </form>
+</body>
+
+</html>
+
